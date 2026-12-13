@@ -1,7 +1,7 @@
 {
   "product": "petadata-explorer",
-  "version": "1.8.4",
-  "released_at": "2026-12-06T18:48:08Z",
+  "version": "1.8.7",
+  "released_at": "2026-12-13T00:48:11Z",
   "platforms": {
     "windows": {
       "type": "store",
@@ -9,14 +9,14 @@
     },
     "linux": {
       "deb": {
-        "url": "https://petadata-com-br.github.io/explorer-dist/apt/pool/main/p/petadata-explorer/petadata-explorer_1.8.4_amd64.deb",
-        "sha256": "71174c2a1a0f508f8fae83a091a5c6b5a7d8d4def160d1ec0008b3d4123afff7",
-        "size": 16706290
+        "url": "https://petadata-com-br.github.io/explorer-dist/apt/pool/main/p/petadata-explorer/petadata-explorer_1.8.7_amd64.deb",
+        "sha256": "2fd3932826bff0835c9773e1fe0dfe9ccd8bf3257c024d8ef378b9115d8968a6",
+        "size": 16809166
       },
       "rpm": {
-        "url": "https://petadata-com-br.github.io/explorer-dist/rpm/petadata-explorer-1.8.4.x86_64.rpm",
-        "sha256": "25743e62b376b384e92885a5a76acf709f306b002bf2e382e979b7f8e385c4dc",
-        "size": 16696198
+        "url": "https://petadata-com-br.github.io/explorer-dist/rpm/petadata-explorer-1.8.7.x86_64.rpm",
+        "sha256": "11d15d789d10eec0b5de7450aba5321f1438b6e5a5eb33d89e5894cad0312c83",
+        "size": 16797562
       },
       "apt": {
         "sources_line": "deb [arch=amd64 signed-by=/etc/apt/keyrings/petadata.gpg] https://petadata-com-br.github.io/explorer-dist/apt stable main",
