@@ -474,3 +474,23 @@ Description: Petadata Explorer: browse and manage your Petadata storage.
 License: Proprietary
 Vendor: Petadata
 
+Package: petadata-explorer
+Architecture: amd64
+Version: 1.8.8
+Priority: optional
+Section: utils
+Maintainer: Petadata <tm@petadata.com.br>
+Installed-Size: 44948
+Depends: libgtk-3-0, libblkid1, liblzma5, libsecret-1-0, libegl1, libgles2, zenity | kdialog | qarma
+Recommends: gnome-keyring
+Filename: pool/main/p/petadata-explorer/petadata-explorer_1.8.8_amd64.deb
+Size: 16809938
+MD5sum: 7d23861ca881b2e2dde4c23b15db2a47
+SHA1: df08e4e68460cee2057dc8beee15989a167c8b87
+SHA256: 5a158b41bc95bb8fedf483b813587573429c4673dc4bf13bf6e0e59d9e9f5f90
+SHA512: 1cc3f18b1ac07b71a62bedcda8728472e2b820e51c3a1f66e7ef2e12f4a7e45985761d21f64d2c9ce7dd79ea963382270e7a6bced369600d96c7e314cefd993d
+Homepage: https://petadata.com.br
+Description: Petadata Explorer: browse and manage your Petadata storage.
+License: Proprietary
+Vendor: Petadata
+
